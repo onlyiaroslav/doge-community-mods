@@ -1,0 +1,535 @@
+{
+ "schema": 1,
+ "generated": "",
+ "projects": [
+  {
+   "id": "betterdeserttemples",
+   "kind": "mod",
+   "name": "YUNG's Better Desert Temples",
+   "summary": "The desert temple: 198 carried templates, its jigsaw pools and its loot, generating in game.",
+   "description": "A Horizon port of [YUNG's Better Desert Temples](https://github.com/YUNG-GANG/YUNGs-Better-Desert-Temples) (LGPL-3.0, by **YUNGNICKYOUNG** and **Acarii**) for Horizon. This is a **content carry**: the temple's 198 structure templates, its jigsaw pools, its structure set and its loot, with the Java pieces rewritten as data.\n\n**What works**\n\n- The temple generates: `locate structure betterdeserttemples:desert_temple` finds one, and `/place structure` writes it — measured at **1,262 cut sandstone, 302 smooth sandstone, 174 blue terracotta, 119 yellow terracotta, 11 sandstone walls, 10 iron chains and 2 spawners** placed, with the processors' removals applied (no diorite, no stained glass, no blue or yellow concrete survive).\n- Its chests roll the carried loot tables (14 stacks measured in one chest).\n- The placement rule keeps upstream's intent — random spread with a salt and spacing, and no temple within 48 blocks of a river or ocean at y 120.\n\n**Not carried**\n\n- the entity processors (banner, armour stand, item frame, pharaoh) — no data form at this target;\n- four approximations: sponge clusters, the purple/quartz pillar and yellow-glass fills below each piece, and acacia waterlogging;\n- vanilla desert pyramids still generate (the target has no key to disable another mod's structure set), and the mod's mining-fatigue effect is not applied.\n\nLicence: LGPL-3.0. `LICENSE`, the GPL-3.0 text and a NOTICE naming both authors, the upstream URL and the jar's SHA-256 travel inside the package.",
+   "authors": [
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/yungs_better_desert_temples",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/betterdeserttemples.png?v=ac8a9d8099b0",
+   "categories": [
+    "utility"
+   ],
+   "tags": [
+    "port",
+    "horizon"
+   ],
+   "versions": [
+    {
+     "version": "0.2.4",
+     "published": "2026-12-17",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "betterdeserttemples-0.2.4.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/betterdeserttemples-0.2.4.smod",
+      "size": 654912,
+      "sha256": "766400bdb959a89edd54e8112b6870acd002c5eea5b185679ed4dd21bc3f2f06"
+     }
+    }
+   ]
+  },
+  {
+   "id": "betterendisland",
+   "kind": "mod",
+   "name": "YUNG's Better End Island",
+   "summary": "A complete redesign of the End island: 41 arena structure templates, the dragon-immune arena tag and the mod's strings",
+   "description": "A complete redesign of the End island: 41 arena structure templates, the dragon-immune arena tag and the mod's strings\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3, Horizon SDK `0b14f8a` and horizon-mixins `e59da90`. The full corresponding source ships in this repository beside the artifact.\n\nUpstream repository: https://github.com/yungnickyoung/YUNGs-Better-End-Island",
+   "authors": [
+    "YUNGNICKYOUNG",
+    "Acarii",
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/yungs_better_end_island",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/betterendisland.png?v=8f1ca054257a",
+   "categories": [
+    "adventure"
+   ],
+   "tags": [
+    "port",
+    "worldgen",
+    "structures"
+   ],
+   "versions": [
+    {
+     "version": "0.2.2",
+     "published": "2026-12-16",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "betterendisland-0.2.2.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/betterendisland-0.2.2.smod",
+      "size": 232221,
+      "sha256": "87e4d19f5fc3a0255eb430253098b4026f12a225beb0628307a4e5c803db65cf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "betterjungletemples",
+   "kind": "mod",
+   "name": "YUNG's Better Jungle Temples",
+   "summary": "The jungle temple: 127 templates, its pools and loot, with the Java processors rewritten as data.",
+   "description": "A Horizon port of [YUNG's Better Jungle Temples](https://github.com/YUNG-GANG/YUNGs-Better-Jungle-Temples) (LGPL-3.0, by **YUNGNICKYOUNG** and **Acarii**) for Horizon. A **content carry**: 127 structure templates, 17 jigsaw pools, two processor lists, its structure set and its loot.\n\n**Measured in game:** `/place structure` writes **20,026 cobblestone, 9,003 mossy cobblestone, 2,188 mossy stone bricks, 1,538 infested cobblestone**, and **zero** of the templates' granite/red-sandstone/glass placeholders — which is the proof the mod's own processors ran; a chest rolls 6 stacks from its loot tables; `locate structure` answers from a **world-generated** temple 242 blocks out. Controls: a vanilla jungle pyramid places with none of our markers, and without the content our id is refused at both `/place` and `/locate`.\n\n**Not carried:** dispensers are empty (up to nine random arrows), cave vines do not fruit, four of 39 replacements lose their random facing/half, placed water does not flow, vanilla jungle pyramids still generate (the target has no key to disable another mod's structure set), and the Create/Supplementaries/Alex's Mobs rooms are absent exactly as upstream is without those mods.\n\nLicence: LGPL-3.0; the LGPL text and a NOTICE naming both authors, the upstream URL and the jar's SHA-256 travel with the package.",
+   "authors": [
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/yungs_better_jungle_temples",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/betterjungletemples.png?v=ef773730237c",
+   "categories": [
+    "utility"
+   ],
+   "tags": [
+    "port",
+    "horizon"
+   ],
+   "versions": [
+    {
+     "version": "0.2.0",
+     "published": "2026-11-10",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "betterjungletemples-0.2.0.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/betterjungletemples-0.2.0.smod",
+      "size": 631718,
+      "sha256": "2c8dd484563943d34621015a4428d04ec4795c94dd3ad8d7bf53467cb9736b72"
+     }
+    }
+   ]
+  },
+  {
+   "id": "betteroceanmonuments",
+   "kind": "mod",
+   "name": "YUNG's Better Ocean Monuments",
+   "summary": "YUNG's Better Ocean Monuments as carried worldgen: a deep-ocean jigsaw structure, 13 template pools, 59 templates and the jar's ten processors.",
+   "description": "A Horizon port of [YUNG's Better Ocean Monuments 4.1.2](https://github.com/YUNG-GANG/YUNGs-Better-Ocean-Monuments) by YUNG GANG (**LGPL-3.0-only**), carried as worldgen data.\n\nThis is a **content-only** package: `kind = \"mod\"`, `api = \"0.2\"`, no Rust source and no `[native]` block. It carries the mod's own worldgen — one deep-ocean jigsaw structure, 13 template pools, 59 structure templates and one loot table — unchanged.\n\n**What the port does.** Upstream's ten Java structure processors flood the monument's interior with water, waterlog its slabs and stairs, and decorate it with prismarine slabs, oxidised copper, seagrass and sponges. This port expresses them as the game's own processor types (`horizon:flood_air`, `horizon:waterlog`, `horizon:keep_world_block`, `horizon:pick`, `horizon:yung_pillar`, `minecraft:rule`) instead of shipping Java, so the monument builds from the carried data with no code of its own.\n\n**Not yet ported.** There is no code to port — the mod is data plus ten processors. The one place this port could differ from upstream is a processor whose behaviour the engine does not offer exactly, and each mapping is recorded in the port's `notes.md`.\n\nUpstream's licence and notice travel inside the package. Pinned to Horizon `0b14f8a` and horizon-mixins `e59da90`.\n",
+   "authors": [
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/yungs_better_ocean_monuments",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/betteroceanmonuments.png?v=731f5a57aa0b",
+   "categories": [
+    "adventure"
+   ],
+   "tags": [
+    "port",
+    "worldgen",
+    "structures"
+   ],
+   "versions": [
+    {
+     "version": "0.2.2",
+     "published": "2026-12-18",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "betteroceanmonuments-0.2.2.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/betteroceanmonuments-0.2.2.smod",
+      "size": 881998,
+      "sha256": "17766fa5bd84946b5ece5c5301f0e1a5f4e03488c9c3d247b153e20d5aff92be"
+     }
+    }
+   ]
+  },
+  {
+   "id": "betterstrongholds",
+   "kind": "mod",
+   "name": "YUNG's Better Strongholds",
+   "summary": "YUNG's Better Strongholds as carried worldgen: the jar's structure, pools, templates and vanilla rule processors, upgraded to Minecraft 26.3.",
+   "description": "A Horizon port of [YUNG's Better Strongholds 5.1.3](https://github.com/YUNG-GANG/YUNGs-Better-Strongholds) by **YUNGNICKYOUNG and Acarii** (**LGPL-3.0-only**), carried as worldgen data.\n\nThis is a **content-only** package: `kind = \"mod\"`, `api = \"0.2\"`, no Rust source and no `[native]` block. The jar's `assets/` and `data/` are upgraded to Minecraft 26.3, and the structure is carried as written — YUNG's jigsaw, size 15, start pool and start jigsaw, absolute `start_height` from −30 to 11, `max_distance_from_center` 116.\n\n**What still runs.** The vanilla `minecraft:rule` processors the port's lists precede are kept, so the mossy, cracked and infested weathering and the red-glass to TNT swap still happen.\n\n**Not yet ported**\n\n- **Vanilla strongholds still generate alongside ours.** Upstream suppresses them in a mixin; this pin has no `horizon:disables` key for a structure set, so both are placed.\n- **Eight Java structure processors are dropped** (ruin, banner, ore, armor stand, item frame, rare block, redstone, leg): a processor list holding an unknown type is refused whole, so the carry drops the unknown entries and keeps the vanilla rules they precede.\n- **`/locate structure stronghold` is not redirected** to `betterstrongholds:stronghold`; that is command behaviour, not data.\n- **`max_y: 60` and YUNG's `enhanced_terrain_adaptation` do not run** — only vanilla terrain adaptation applies, so the structure is not buried by its own kernel.\n\nUpstream's licence and notice travel inside the package. Pinned to Horizon `0b14f8a` and horizon-mixins `e59da90`.\n",
+   "authors": [
+    "YUNGNICKYOUNG",
+    "Acarii",
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/betterstrongholds",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/betterstrongholds.png?v=c38f4ca9cb37",
+   "categories": [
+    "adventure"
+   ],
+   "tags": [
+    "port",
+    "worldgen",
+    "structures"
+   ],
+   "versions": [
+    {
+     "version": "0.2.5",
+     "published": "2026-12-18",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "betterstrongholds-0.2.5.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/betterstrongholds-0.2.5.smod",
+      "size": 275270,
+      "sha256": "32056c5b0c7f5883410bf1f85f5b35fba4d7b9d331d4deb07ba57f4e426d5263"
+     }
+    }
+   ]
+  },
+  {
+   "id": "betterwitchhuts",
+   "kind": "mod",
+   "name": "YUNG's Better Witch Huts",
+   "summary": "YUNG's Better Witch Huts, carried to Horizon: two jigsaw structures (witch huts and witch circles) with their templates, legs, mobs and chest loot, in the…",
+   "description": "YUNG's Better Witch Huts, carried to Horizon: two jigsaw structures (witch huts and witch circles) with their templates, legs, mobs and chest loot, in the swamps.\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3, Horizon SDK `0b14f8a` and horizon-mixins `e59da90`. The full corresponding source ships in this repository beside the artifact.",
+   "authors": [
+    "YUNGNICKYOUNG",
+    "Acarii",
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/yungs_better_witch_huts",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/betterwitchhuts.png?v=dde37b6b8926",
+   "categories": [
+    "adventure"
+   ],
+   "tags": [
+    "port",
+    "worldgen",
+    "structures"
+   ],
+   "versions": [
+    {
+     "version": "0.2.0",
+     "published": "2026-11-18",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "betterwitchhuts-0.2.0.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/betterwitchhuts-0.2.0.smod",
+      "size": 36372,
+      "sha256": "f20aa25cb32205e68ec050ba03f7b33d4740616888b45974a21c53d6bbe58553"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crystalix",
+   "kind": "mod",
+   "name": "Crystalix",
+   "summary": "A Horizon port of crystalix.",
+   "description": "A port of [crystalix](https://github.com/Satherov/Crystalix) by Satherov.\n\nFirst publication of a content-only data port: three glass blocks, the wand item, four shaped recipes, three loot tables, eleven tags, four advancements and six languages. The pin's recipe dialect rejects the artefact's c: tags, object-form ingredients and condition shape, so three minimal rewrites were proved from the failure log and applied; the original c: ingredients are recorded blocked(c-tags-unadmitted) rather than silently accepted. Proven by crafting all four recipes in game with every ingredient consumed and a loot table dropping one item, against an unmodded control and an inverted self-test. Kind is mod from 0.1.0 because the tier is data and the code families are not ported; fits correctly does not apply to a code-free package.\n",
+   "authors": [
+    "Satherov, AdLf0208"
+   ],
+   "license": "LGPL-3.0-or-later",
+   "source": "https://github.com/AdLf0208/crystalix",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/crystalix.png?v=58fe6a69c595",
+   "categories": [
+    "utility"
+   ],
+   "tags": [
+    "port",
+    "horizon"
+   ],
+   "versions": [
+    {
+     "version": "0.2.3",
+     "published": "2026-12-21",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "crystalix-0.2.3.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/crystalix-0.2.3.smod",
+      "size": 54357,
+      "sha256": "18ba8f1fee04002fcbbf72c6cb3f12d9ed90b5c4bd842a36dcd948b87f851bc5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kotost_gems",
+   "kind": "mod",
+   "name": "Kotost Gems",
+   "summary": "Gems for Kotost Skill Tree: citrine, iriscite, jade, ruby and sapphire in six tiers, and vacucite.",
+   "description": "The gem items for the native mod **Kotost Skill Tree** (`kotost_skilltree` 0.2.0): citrine, iriscite, jade, ruby and sapphire, each in six tiers from \"crumbled\" to \"exceptional\", and vacucite, with their icons and Russian and English names, in their own creative tab.\n\nThis pack has only the items. Drops from ores, sockets in tools, weapons and armour, socketing on the anvil, tooltips and bonuses are the skill tree's: install both, on the server and the client.\n\nThe textures and names come from Passive Skill Tree 0.6.14a by Daripher (GPL-3.0), baked by `tools/bake.py` in the source repository. No Minecraft code or assets are included.",
+   "authors": [
+    "Kotost Games"
+   ],
+   "license": "GPL-3.0-or-later",
+   "source": "https://github.com/Leks2000/kotost-skilltree",
+   "owners": [
+    "Leks2000"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/kotost_gems.png?v=2ab5be18a7ae",
+   "categories": [
+    "equipment"
+   ],
+   "tags": [
+    "gems",
+    "sockets",
+    "skill",
+    "tree",
+    "rpg",
+    "items"
+   ],
+   "screenshots": [
+    "https://horizon-rust.github.io/horizon-mods/screenshots/kotost_gems/1.png",
+    "https://horizon-rust.github.io/horizon-mods/screenshots/kotost_gems/2.png",
+    "https://horizon-rust.github.io/horizon-mods/screenshots/kotost_gems/3.png"
+   ],
+   "versions": [
+    {
+     "version": "0.2.0",
+     "published": "2026-11-14",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "kotost_gems-0.2.0.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/kotost_gems-0.2.0.smod",
+      "size": 60929,
+      "sha256": "315da41c7c299c9c39b42152611d29a9bb872e5a495bfffab4c998da41144117"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mostructures",
+   "kind": "mod",
+   "name": "MoStructures",
+   "summary": "New structures for Minecraft (carried structures and loot tables), Horizon port",
+   "description": "New structures for Minecraft, carried over as Horizon content: structures and their loot tables.\n\n**Implemented so far:** the full carried structure set with all 17 loot tables rolled and asserted in game (16 container-proven; pyramid_custom barrel-only with the missing-container gap recorded).\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3. The full corresponding source ships in this repository beside the artifact.",
+   "authors": [
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/mostructures",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/mostructures.png?v=9eb8104d5aa7",
+   "categories": [
+    "adventure"
+   ],
+   "tags": [
+    "port",
+    "worldgen",
+    "structures"
+   ],
+   "versions": [
+    {
+     "version": "0.1.1",
+     "published": "2026-12-15",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "mostructures-0.1.1.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/mostructures-0.1.1.smod",
+      "size": 742951,
+      "sha256": "b207bc97d52e60ee85ba2312d9426bbea84abc5031e0c38b61ab259d69aa5c1e"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mvs",
+   "kind": "mod",
+   "name": "MVS - Moog's Voyager Structures",
+   "summary": "160+ structures carried to 26.3: villages, towers, cathedrals, wells and carts, with their loot.",
+   "description": "A port of [MVS - Moog's Voyager Structures](https://github.com/Moog-s-Mods/MoogsVoyagerStructures)\nby FinnDog (built by Phantax) for Horizon. The jar is data only, so this port is\nthe content tier as the mod ships it, mapped to Minecraft 26.3:\n\n- **130 structures** (127 overworld, 3 Nether) generated by the vanilla jigsaw\n  system, **116 structure sets** with the mod's 1.65 spread factor and its\n  `min_distance_from_world_origin`, **170 template pools** and **355 NBT\n  templates**.\n- **13 processor lists**, including the 8 spawner-randomizing ones (weighted\n  mobs and timing) as `horizon:spawner_mobs`, and **32 loot tables** in the 26.3\n  shape.\n- The **16 NeoForge `c:` biome tags** the structures select by are restored:\n  26.3 ships none, and without them the overworld structures could never start\n  (proved in game by removing them).\n\nThe `moogs_structures` library is not shipped: its four types are mapped to\nvanilla `minecraft:jigsaw` plus Horizon's `horizon:start_checks`,\n`horizon:piece_limited` and `horizon:enhanced_terrain_adaptation`. Versioned\ntemplate folders for other game versions are carried but inert for 26.3, and\n`when_replacing` is not modelled (no set here uses it). Spawner mobs are carried\nand read by the engine but spawner spawning was not waited for in the in-game\ncheck. **Generated structures stay in the save after the mod is removed** —\nthey are written into the world's chunks like any other worldgen.\n\nThis port is **LGPL-3.0-only**, the same licence as the original, and the\ncomplete corresponding source of the port is in the repository named below\n(full licence text in LICENSE, the GNU GPL v3.0 it incorporates in COPYING).",
+   "authors": [
+    "FinnDog",
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/mvs",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/mvs.png?v=7c09cfa4af4f",
+   "categories": [
+    "adventure",
+    "decoration"
+   ],
+   "tags": [
+    "port",
+    "structures",
+    "worldgen",
+    "loot",
+    "exploration"
+   ],
+   "versions": [
+    {
+     "version": "0.1.0",
+     "published": "2026-11-12",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "mvs-0.1.0.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/mvs-0.1.0.smod",
+      "size": 2245292,
+      "sha256": "ed2ea29693e5627c9d5ff4eda00cb03a0bd0ffd7d5aa770da279df528cfa565b"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nethersdelight",
+   "kind": "mod",
+   "name": "Nether's Delight Refabricated",
+   "summary": "Nether foods for Farmer's Delight: stuffed hoglin, Blackstone Stove and furnaces, propelplants, machetes (needs Farmer's Delight 0.5 or later).",
+   "description": "Nether foods for Farmer's Delight: hoglin and strider dishes, the stuffed hoglin feast, the Blackstone Stove and three furnaces, soul compost and rich soul soil, fungus colonies, the mimicarnation, propelplants and machetes.\n\n**Needs** [farmersdelight](https://playhorizon.dev/mods/farmersdelight) 0.5 or later installed too (declared as a dependency, so the game names it if it's missing). Its stove, furnaces, feast, plants, soils, recipes and mob drops run on that package's code.\n\n**Differences from the original:** The Blackstone furnaces give no experience for what they smelt. The propelplant gives no light, and the Blackstone Stove's light doesn't change with its state. A propelplant broken without the right tool or losing its support breaks without exploding. The mimicarnation's trick of copying a meal on rich soul soil is left out. Soul compost isn't sped up by the soul sand valley biome.\n\nA port of [Nether's Delight Refabricated](https://github.com/DragonsPlusMinecraft/NethersDelightRefabricated) 1.20.1-4.1.1 by RaymondBlaze, a Fabric port and fork of [Nether's Delight](https://github.com/Chefs-Delight/NethersDelight_Forge) by Umpaz, SoyTutta and Sammy (MIT). Published under the Refabricated licence, LGPL-2.1-only. The original copyright and licence notices are kept in the file (LICENSE, LICENSE-FORGE, NOTICE), and the package is its own source.\n\nIts textures, models and data come from the original mod. No Minecraft code is included.",
+   "authors": [
+    "lavoide",
+    "RaymondBlaze",
+    "Umpaz",
+    "SoyTutta",
+    "Sammy"
+   ],
+   "license": "LGPL-2.1-only",
+   "source": "https://github.com/lavoide/horizon-ports/tree/main/nethersdelight",
+   "owners": [
+    "lavoide"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/nethersdelight.png?v=143d4d562010",
+   "categories": [
+    "food"
+   ],
+   "tags": [
+    "homestead",
+    "port"
+   ],
+   "versions": [
+    {
+     "version": "4.1.1-horizon.3",
+     "published": "2026-11-19",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "dependencies": [
+      {
+       "id": "farmersdelight",
+       "version": "^0.5",
+       "sha256": ""
+      }
+     ],
+     "file": {
+      "name": "nethersdelight-4.1.1-horizon.3.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/nethersdelight-4.1.1-horizon.3.smod",
+      "size": 226045,
+      "sha256": "3c2f883551fa6b7e036c672b2303c11dc0d50e36b4c4ce96bf994a2be7f7a712"
+     }
+    }
+   ]
+  },
+  {
+   "id": "repurposed_structures",
+   "kind": "mod",
+   "name": "Repurposed Structures",
+   "summary": "18 outposts and 6 witch huts carried whole, with their pools, processors and loot.",
+   "description": "A Horizon port of [Repurposed Structures](https://github.com/TelepathicGrunt/RepurposedStructures) (LGPL-3.0, by **TelepathicGrunt**) for Horizon. Slice 1 carries **two families whole**: 18 outposts (overworld, nether, ocean and end variants) and 6 witch huts — 24 structures, 5 sets, 80 pools, 21 processor lists, 211 templates, 19 loot tables and 45 biome tags.\n\n**Measured in game:** an oak outpost places with a delta of **351 oak planks and 191 oak fences** and a chest holding the mod's loot; an oak witch hut places 84 oak planks; `minecraft:end_city` through the same path writes 1,933 purpur and **zero** oak planks, so the read-back is not generic. Without the content the id is refused.\n\n**Not carried yet:** the other 83 structures (mineshafts next), and **a mod structure's `spawn_overrides` are not read at this target**, so the outposts' pillagers do not spawn — recorded, not faked.\n\nLicence: LGPL-3.0; the full text and a NOTICE naming the author, upstream URL and jar SHA-256 travel inside the package.",
+   "authors": [
+    "AdLf0208"
+   ],
+   "license": "LGPL-3.0-only",
+   "source": "https://github.com/AdLf0208/repurposed_structures",
+   "owners": [
+    "AdLf0208"
+   ],
+   "icon": "https://horizon-rust.github.io/horizon-mods/icons/repurposed_structures.png?v=937646328317",
+   "categories": [
+    "utility"
+   ],
+   "tags": [
+    "port",
+    "horizon"
+   ],
+   "versions": [
+    {
+     "version": "0.1.11",
+     "published": "2026-12-16",
+     "api": "0.2",
+     "side": "both",
+     "game": "26.3",
+     "capabilities": [
+      "registries"
+     ],
+     "file": {
+      "name": "repurposed_structures-0.1.11.smod",
+      "url": "https://raw.githubusercontent.com/onlyiaroslav/doge-community-mods/main/packages/repurposed_structures-0.1.11.smod",
+      "size": 3206563,
+      "sha256": "7b8e4a285b1e4150848ff46148a1fc800a85db6f576b0477570bea4c688ddf0c"
+     }
+    }
+   ]
+  }
+ ],
+ "revoked": []
+}

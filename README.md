@@ -21,6 +21,14 @@ its own source. A `.smod` is a ZIP file: open it to read or change it. Doge Clie
 | [Nether's Delight Refabricated](https://github.com/lavoide/horizon-ports/tree/main/nethersdelight) | 4.1.1-horizon.3 | lavoide, RaymondBlaze, Umpaz, SoyTutta, Sammy | LGPL-2.1-only | [package](packages/nethersdelight-4.1.1-horizon.3.smod) | [original](https://github.com/horizon-rust/horizon-mods/releases/download/nethersdelight-4.1.1-horizon.3/nethersdelight.hmod) |
 | [Repurposed Structures](https://github.com/AdLf0208/repurposed_structures) | 0.1.11 | AdLf0208 | LGPL-3.0-only | [package](packages/repurposed_structures-0.1.11.smod) | [original](https://github.com/horizon-rust/horizon-mods/releases/download/repurposed_structures-0.1.11/repurposed_structures.hmod) |
 
+## Adding a mod
+
+Put its file (`.smod`, or a `.hmod` made for Horizon) in [packages](packages). A few minutes later it is in Doge Client's
+catalog, without a new version of the app. If the file doesn't say where it comes from, add `about/<id>.json` with
+`{"source": "https://..."}`. What can't be passed on is left out, and the *Catalog* run on the Actions page says why.
+
+Only content mods work this way. Mods with native code need a library made for each version, so they arrive with the app.
+
 ## What we changed
 
 The files come from [Horizon's mod index](https://github.com/horizon-rust/horizon-mods). On 30 December 2026 we changed names in

@@ -1,0 +1,31 @@
+{
+ "name": "Kotost Gems",
+ "summary": "Gems for Kotost Skill Tree: citrine, iriscite, jade, ruby and sapphire in six tiers, and vacucite.",
+ "description": "The gem items for the native mod **Kotost Skill Tree** (`kotost_skilltree` 0.2.0): citrine, iriscite, jade, ruby and sapphire, each in six tiers from \"crumbled\" to \"exceptional\", and vacucite, with their icons and Russian and English names, in their own creative tab.\n\nThis pack has only the items. Drops from ores, sockets in tools, weapons and armour, socketing on the anvil, tooltips and bonuses are the skill tree's: install both, on the server and the client.\n\nThe textures and names come from Passive Skill Tree 0.6.14a by Daripher (GPL-3.0), baked by `tools/bake.py` in the source repository. No Minecraft code or assets are included.",
+ "authors": [
+  "Kotost Games"
+ ],
+ "owners": [
+  "Leks2000"
+ ],
+ "license": "GPL-3.0-or-later",
+ "source": "https://github.com/Leks2000/kotost-skilltree",
+ "icon": "https://horizon-rust.github.io/horizon-mods/icons/kotost_gems.png?v=2ab5be18a7ae",
+ "categories": [
+  "equipment"
+ ],
+ "tags": [
+  "gems",
+  "sockets",
+  "skill",
+  "tree",
+  "rpg",
+  "items"
+ ],
+ "screenshots": [
+  "https://horizon-rust.github.io/horizon-mods/screenshots/kotost_gems/1.png",
+  "https://horizon-rust.github.io/horizon-mods/screenshots/kotost_gems/2.png",
+  "https://horizon-rust.github.io/horizon-mods/screenshots/kotost_gems/3.png"
+ ],
+ "published": "2026-11-14"
+}

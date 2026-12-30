@@ -1,0 +1,25 @@
+{
+ "name": "YUNG's Better Witch Huts",
+ "summary": "YUNG's Better Witch Huts, carried to Horizon: two jigsaw structures (witch huts and witch circles) with their templates, legs, mobs and chest loot, in the…",
+ "description": "YUNG's Better Witch Huts, carried to Horizon: two jigsaw structures (witch huts and witch circles) with their templates, legs, mobs and chest loot, in the swamps.\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3, Horizon SDK `0b14f8a` and horizon-mixins `e59da90`. The full corresponding source ships in this repository beside the artifact.",
+ "authors": [
+  "YUNGNICKYOUNG",
+  "Acarii",
+  "AdLf0208"
+ ],
+ "owners": [
+  "AdLf0208"
+ ],
+ "license": "LGPL-3.0-only",
+ "source": "https://github.com/AdLf0208/yungs_better_witch_huts",
+ "icon": "https://horizon-rust.github.io/horizon-mods/icons/betterwitchhuts.png?v=dde37b6b8926",
+ "categories": [
+  "adventure"
+ ],
+ "tags": [
+  "port",
+  "worldgen",
+  "structures"
+ ],
+ "published": "2026-11-18"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Crystalix",
+ "summary": "A Horizon port of crystalix.",
+ "description": "A port of [crystalix](https://github.com/Satherov/Crystalix) by Satherov.\n\nFirst publication of a content-only data port: three glass blocks, the wand item, four shaped recipes, three loot tables, eleven tags, four advancements and six languages. The pin's recipe dialect rejects the artefact's c: tags, object-form ingredients and condition shape, so three minimal rewrites were proved from the failure log and applied; the original c: ingredients are recorded blocked(c-tags-unadmitted) rather than silently accepted. Proven by crafting all four recipes in game with every ingredient consumed and a loot table dropping one item, against an unmodded control and an inverted self-test. Kind is mod from 0.1.0 because the tier is data and the code families are not ported; fits correctly does not apply to a code-free package.\n",
+ "authors": [
+  "Satherov, AdLf0208"
+ ],
+ "owners": [
+  "AdLf0208"
+ ],
+ "license": "LGPL-3.0-or-later",
+ "source": "https://github.com/AdLf0208/crystalix",
+ "icon": "https://horizon-rust.github.io/horizon-mods/icons/crystalix.png?v=58fe6a69c595",
+ "categories": [
+  "utility"
+ ],
+ "tags": [
+  "port",
+  "horizon"
+ ],
+ "published": "2026-12-21"
+}

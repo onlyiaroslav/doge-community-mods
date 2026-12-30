@@ -1,0 +1,23 @@
+# A file added to packages/ or about/ is in the app's catalog a few minutes later: no new version of the app is needed.
+name: Catalog
+on:
+  push:
+    branches: [main]
+    paths: ["packages/**", "about/**", "tools/catalog.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: catalog
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 tools/catalog.py
+      - run: |
+          git add -A catalog.json packages
+          git diff --cached --quiet && exit 0
+          git -c user.name="catalog" -c user.email="catalog@users.noreply.github.com" commit -m "The catalog, from its packages"
+          git push
